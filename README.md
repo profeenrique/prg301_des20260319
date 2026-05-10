@@ -10,7 +10,7 @@ Ingresa las horas de uso en la tarde: 1
 Ingresa las horas de uso en la noche: 2
 ```
 
-**⬆️ Salida esperada:**
+**⬆️ Salida:**
 ```
 Hoy usaste tu celular 5 horas en total
 ```
@@ -27,7 +27,7 @@ Ingresa las horas del día 2: 7
 Ingresa las horas del día 3: 8
 ```
 
-**⬆️ Salida esperada:**
+**⬆️ Salida:**
 ```
 Dormiste un total de 21 horas en 3 días
 ```
